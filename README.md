@@ -1,0 +1,1 @@
+Modern UI/UX design for a social media platform featuring lightweight chat, media sharing, and reels. Includes a unique “Challenges Frame” for fitness, study, and creator tasks. Focused on clean design, intuitive navigation, and engaging, user-centric experience.
